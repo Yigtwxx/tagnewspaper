@@ -23,6 +23,8 @@ export async function POST(request: NextRequest): Promise<Response> {
   if (!secretMatches(provided, expected)) {
     return Response.json({ ok: false, error: 'unauthorized' }, { status: 401 });
   }
-  revalidateTag(NEWS_TAG, 'max');
+  // Not 'max': that serves the previous render to the next visitor however old it is, so a
+  // quiet page showed a weeks-old issue. Expiring at once makes the next request render fresh.
+  revalidateTag(NEWS_TAG, { expire: 0 });
   return Response.json({ ok: true, revalidated: NEWS_TAG });
 }
