@@ -14,7 +14,7 @@ dependencies = [
   "pydantic>=2.14.4",
   "pymongo>=4.20.2",
   "python-dotenv>=1.2",
-  "rapidfuzz>=3.14",
+  "rapidfuzz>=3.14.7",
   "tenacity>=9.2",
   "trafilatura>=2.3",
 ]
