@@ -16,7 +16,7 @@ dependencies = [
   "python-dotenv>=1.2",
   "rapidfuzz>=3.14",
   "tenacity>=9.2",
-  "trafilatura>=2.3",
+  "trafilatura>=2.4.0",
 ]
 
 [project.scripts]
